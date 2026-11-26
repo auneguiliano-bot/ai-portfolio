@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的个人 AI 档案 | Thomas</title>
+  <meta name="description" content="Thomas 的个人 AI 档案与作品集，展示人工智能、自动化与数据工程相关项目。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 导航 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Thomas<span class="accent">AI</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="切换菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 英雄区 -->
+  <header class="hero" id="home">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="badge">个人 AI 档案</span>
+        <h1>你好，我是 Thomas</h1>
+        <p class="subtitle">人工智能 · 自动化 · 数据工程 · 构建实用 AI 工具与 Agent</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">查看项目</a>
+          <a href="https://github.com/thomas" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-card">
+          <img src="assets/profile.png" alt="个人头像" class="profile-img" onerror="this.src='assets/preview_grid.png'" />
+          <div class::"profile-stats" aria-hidden="true">
+            <div class="stat"><span class="stat-value">3+</span><span class="stat-label">AI 项目</span></div>
+            <div class="stat"><span class="stat-value">5+</span><span class="stat-label">自动化脚本</span></div>
+            <div class="stat"><span class="stat-value">100%</span><span class="stat-label">开源</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>我是一名专注于 <strong>人工智能与自动化</strong> 的开发者，热衷于将 AI 能力转化为实用的工具与工作流。</p>
+          <p>我的个人 AI 档案记录了我在 <strong>大模型应用、Agent 开发、数据爬取与处理、可视化</strong> 等方向的实践与探索。所有代码均开源，欢迎查看与交流。</p>
+          <ul class="about-list">
+            <li><strong>兴趣方向：</strong> LLM Agent、自动化工作流、数据工程、AI 应用开发</li>
+            <li><strong>常用工具：</strong> Python、JavaScript、Git、GitHub Actions、Docker</li>
+            <li><strong>核心理念：</strong> 构建能真正解决问题的实用 AI 工具，代码开源，文档完善</li>
+          </ul>
+        </div>
+        <div class="about-highlight">
+          <div class="highlight-card">
+            <h3>📂 档案内容</h3>
+            <p>本页面托管于 GitHub Pages，源代码全部开源。点击下方“项目”了解每个仓库的详细介绍与演示。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">技能与工具</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>🤖 AI / 大模型</h3>
+          <ul class="skill-list">
+            <li>LLM 提示工程</li>
+            <li>Agent 开发</li>
+            <li>RAG 与知识库</li>
+            <li>模型微调基础</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>🐍 后端与脚本</h3>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>异步编程 (asyncio)</li>
+            <li>数据爬取与清洗</li>
+            <li>SQLite / 数据库</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>🌐 前端与展示</h3>
+          <ul class="skill-list">
+            <li>HTML / CSS / JavaScript</li>
+            <li>GitHub Pages 部署</li>
+            <li>数据可视化</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>⚙️ 工程与运维</h3>
+          <ul class="skill-list">
+            <li>Git 与 GitHub</li>
+            <li>GitHub Actions CI/CD</li>
+            <li>Docker 基础</li>
+            <li>Linux 命令行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目 -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">精选项目</h2>
+      <p class="section-subtitle">点击项目标题跳转 GitHub 仓库查看源码与文档</p>
+      <div class="projects-grid">
+        <!-- 项目卡片由 JS 渲染，也可直接写入 HTML -->
+        <article class="project-card">
+          <div class="project-info">
+            <span class="project-tag">AI Agent</span>
+            <h3>Compute Scout Agent</h3>
+            <p>自动化计算资源探测与监控 Agent，基于 Python 开发，可用于 GPU/算力资源的自动发现与状态追踪。</p>
+            <div class="project-meta">
+              <span>Python</span>
+              <span>asyncio</span>
+              <span>Agent</span>
+            </div>
+          </div>
+          <a href="https://github.com/thomas/compute-scout-agent" target="_blank" rel="noopener" class="project-link">查看仓库 →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-info">
+            <span class="project-tag">数据爬取</span>
+            <h3>GPU Rent Scraper</h3>
+            <p>GPU 云服务租赁价格爬虫与增强版，自动抓取并整理不同平台的算力租赁信息，输出结构化数据。</p>
+            <div class="project-meta">
+              <span>Python</span>
+              <span>Scrapy/Requests</span>
+              <span>SQLite</span>
+            </div>
+          </div>
+          <a href="https://github.com/thomas/gpu-rent-scraper" target="_blank" rel="noopener" class="project-link">查看仓库 →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-info">
+            <span class="project-tag">可视化</span>
+            <h3>WeChat Sticker 生成器</h3>
+            <p>基于 Python 的微信表情包制作工具，支持批量生成 PNG 表情与 GIF 动图，附预览网格。</p>
+            <div class="project-meta">
+              <span>Python</span>
+              <span>Pillow</span>
+              <span>GIF</span>
+            </div>
+          </div>
+          <a href="https://github.com/thomas/wechat-sticker-maker" target="_blank" rel="noopener" class="project-link">查看仓库 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">联系我</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>欢迎通过 GitHub Issues 或 Pull Requests 与我交流，也可发送邮件讨论 AI 与自动化相关话题。</p>
+          <div class="contact-links">
+            <a href="https://github.com/thomas" target="_blank" rel="noopener" class="contact-item">
+              <span>🐙</span> GitHub: @thomas
+            </a>
+            <a href="mailto:your-email@example.com" class="contact-item">
+              <span>✉️</span> 发送邮件
+            </a>
+          </div>
+        </div>
+        <div class="contact-social">
+          <a href="https://github.com/thomas" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2024 Thomas. 个人 AI 档案，基于 GitHub Pages 部署，全部开源。</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
